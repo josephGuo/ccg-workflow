@@ -52,6 +52,24 @@ export const SPONSORS: readonly SponsorGateway[] = [
     },
   },
   {
+    id: '88api',
+    name: '88API Token聚合平台',
+    signupUrl: 'https://88api.net/sign-up?aff=hH2T',
+    anthropicBaseUrl: 'https://api.88api.net',
+    tagline: {
+      'zh-CN': '统一接口接入文本、图片、语音、视频模型，支持国际付款、可开发票',
+      en: 'one API for text, image, voice and video models, with international payments and invoices',
+    },
+    getKeyNote: { 'zh-CN': '', en: '' },
+    codex: {
+      name: '88API',
+      base_url: 'https://api.88api.net/v1',
+      wire_api: 'responses',
+      // Env names cannot start with a digit, so the id is not reused here.
+      env_key: 'API88_API_KEY',
+    },
+  },
+  {
     id: 'apimart',
     name: 'APIMart',
     signupUrl: 'https://go.apimart.ai/gh-ccg-workflow',
